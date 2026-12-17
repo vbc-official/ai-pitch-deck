@@ -45,14 +45,14 @@
 
 ## Worked Example (Ví dụ thực tế tại Việt Nam)
 
-**Startup:** *Kế Toán Nhanh AI* — Nền tảng tự động đối soát hóa đơn đầu vào và lập tờ khai thuế cho hộ kinh doanh F&B tại Việt Nam. Gọi vốn vòng **Seed: \$350.000** (Runway 18 tháng).
+**Startup:** *Kế Toán Nhanh AI* - Nền tảng tự động đối soát hóa đơn đầu vào và lập tờ khai thuế cho hộ kinh doanh F&B tại Việt Nam. Gọi vốn vòng **Seed: \$350.000** (Runway 18 tháng).
 
 - **One-liner (Slide 1):** *"Giúp 500.000 quán ăn, cà phê tại Việt Nam tự động hóa 90% công việc kế toán thuế chỉ bằng chụp ảnh hóa đơn qua Zalo."*
 - **Market Size Bottom-up (Slide 5):**
   - TAM: 540.000 hộ kinh doanh F&B tại VN x \$240/năm = **\$129.6M/năm**.
   - SAM: 180.000 quán tại 5 thành phố lớn có sử dụng POS = **\$43.2M/năm**.
   - SOM (Mục tiêu 3 năm - 5% SAM): 9.000 quán trả phí = **\$2.16M ARR**.
-- **Traction & Unit Economics (Slide 7–8):**
+- **Traction & Unit Economics (Slide 7-8):**
   - Hiện có 320 quán trả phí (\$18/tháng) -> **\$5.760 MRR**, tăng trưởng **22% MoM**, Churn Rate 2,1%/tháng.
   - `CAC = \$38` (qua đội ngũ sales cộng tác viên với các hãng máy POS), `LTV = \$420` (thời gian gắn bó TB 24 tháng, Gross Margin 82%) -> **LTV : CAC = 11x**, Payback Period = **2.6 tháng**.
 - **The Ask & Use of Funds (Slide 12):**

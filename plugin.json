@@ -1,6 +1,6 @@
 {
   "name": "ai-pitch-deck",
-  "displayName": "AI Pitch Deck (AI-55) — Tạo bài thuyết trình gọi vốn",
+  "displayName": "AI Pitch Deck - Tạo bài thuyết trình gọi vốn",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -11,7 +11,7 @@
   "description": "Tạo bài thuyết trình gọi vốn. Dành cho Startup gọi vốn.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
-    "Startup đang chuẩn bị gọi vốn vòng Pre-seed, Seed hoặc Series A cần cấu trúc lại toàn bộ bộ slide thuyết trình (10–12 slide)",
+    "Startup đang chuẩn bị gọi vốn vòng Pre-seed, Seed hoặc Series A cần cấu trúc lại toàn bộ bộ slide thuyết trình (10-12 slide)",
     "Founder đã có ý tưởng hoặc số liệu rời rạc nhưng chưa biết cách kể câu chuyện (Storytelling) mạch lạc, chứng minh Why Now và Unit Economics",
     "Cần rà soát, nâng cấp Pitch Deck hiện có trước buổi Demo Day hoặc cuộc họp 1-on-1 với nhà đầu tư"
   ]
