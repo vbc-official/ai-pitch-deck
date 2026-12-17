@@ -17,6 +17,8 @@ metadata:
 
 # AI Pitch Deck
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill hỗ trợ founder và startup xây dựng nội dung Pitch Deck gọi vốn sắc bén theo khung chuẩn Sequoia Capital / Y Combinator, tối ưu tính thuyết phục trước quỹ đầu tư (VC/Angel) và chuẩn bị sẵn kịch bản phản biện Q&A.
 
 ## Khi nào kích hoạt (When to Use)

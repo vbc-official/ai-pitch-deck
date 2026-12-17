@@ -1,6 +1,6 @@
 {
   "name": "ai-pitch-deck",
-  "displayName": "AI Pitch Deck - Tạo bài thuyết trình gọi vốn",
+  "displayName": "AI Pitch Deck - Create investor-ready fundraising pitch decks | Tạo bài thuyết trình gọi vốn",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-pitch-deck",
   "homepage": "https://github.com/vbc-official/ai-pitch-deck",
-  "description": "Tạo bài thuyết trình gọi vốn. Dành cho Startup gọi vốn.",
+  "description": "Create investor-ready fundraising pitch decks. Tạo bài thuyết trình gọi vốn. Target: Fundraising Startups / Startup gọi vốn.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Startup đang chuẩn bị gọi vốn vòng Pre-seed, Seed hoặc Series A cần cấu trúc lại toàn bộ bộ slide thuyết trình (10-12 slide)",
