@@ -1,18 +1,7 @@
 ---
 name: ai-pitch-deck
-description: Tạo bài thuyết trình gọi vốn (Pitch Deck) 10-12 slide theo chuẩn Sequoia / Y Combinator, tích hợp chứng minh Unit Economics, cấu trúc Ask & Use of Funds, và bộ câu hỏi phản biện từ nhà đầu tư (Investor Q&A Defense).
-metadata:
-  code: AI-55
-  title: "AI Pitch Deck"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Startup gọi vốn"
-  menu_categories:
-    - "New Skills"
-    - "Business"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Pitch Deck: Tạo bài thuyết trình gọi vốn (Pitch Deck) 10-12 slide theo chuẩn Sequoia / Y Combinator, tích hợp chứng minh Unit Economics, cấu trúc Ask & Use of Funds, và bộ câu hỏi phản biện từ nhà đầu tư (Investor Q&A Defense).
 ---
 
 # AI Pitch Deck
