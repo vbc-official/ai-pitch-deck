@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-pitch-deck",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create investor-ready fundraising pitch decks. Tạo bài thuyết trình gọi vốn. Target: Fundraising Startups / Startup gọi vốn.",
+  "description": "Create investor-ready fundraising pitch decks | Tạo bài thuyết trình gọi vốn",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Startup đang chuẩn bị gọi vốn vòng Pre-seed, Seed hoặc Series A cần cấu trúc lại toàn bộ bộ slide thuyết trình (10-12 slide)",

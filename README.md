@@ -55,6 +55,14 @@ Copy `skills/ai-pitch-deck/` into `~/.gemini/config/skills/`, `~/.claude/skills/
 - *"Founder đã có ý tưởng hoặc số liệu rời rạc nhưng chưa biết cách kể câu chuyện (Storytelling) mạch lạc, chứng minh Why Now và Unit Economics"*
 - *"Cần rà soát, nâng cấp Pitch Deck hiện có trước buổi Demo Day hoặc cuộc họp 1-on-1 với nhà đầu tư"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create investor-ready fundraising pitch decks
+- **Target Audience:** Fundraising Startups
+- **Operating Manual:** See [skills/ai-pitch-deck/SKILL.md](./skills/ai-pitch-deck/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-pitch-deck to create investor-ready fundraising pitch decks."*
+
 ---
 
 ## License / Giấy phép

@@ -1,7 +1,7 @@
 ---
 name: ai-pitch-deck
 description: >-
-  Use when applying AI Pitch Deck: Tạo bài thuyết trình gọi vốn (Pitch Deck) 10-12 slide theo chuẩn Sequoia / Y Combinator, tích hợp chứng minh Unit Economics, cấu trúc Ask & Use of Funds, và bộ câu hỏi phản biện từ nhà đầu tư (Investor Q&A Defense).
+  Use when you need to create investor-ready fundraising pitch decks | Kích hoạt khi cần tạo bài thuyết trình gọi vốn.
 ---
 
 # AI Pitch Deck
